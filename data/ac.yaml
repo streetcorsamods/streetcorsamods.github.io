@@ -10,6 +10,14 @@ groups:
     es: { title: Autos, text: "Autos para Assetto Corsa solo, sin Street Corsa. Arrastra el zip a Content Manager, o copia su carpeta content en la carpeta de Assetto Corsa. Se recomienda Custom Shaders Patch." }
     pt: { title: Carros, text: "Carros para o Assetto Corsa sozinho, sem o Street Corsa. Arraste o zip para o Content Manager, ou copie a pasta content dele para a pasta do Assetto Corsa. Custom Shaders Patch recomendado." }
     items:
+      - name: Pontiac Bonneville 1958
+        id: pontiac_bonneville_1958
+        url: https://sourceforge.net/projects/streetcorsa-mods/files/pontiac-bonneville-1958/pontiac_bonneville_1958_v1.0.zip/download
+        size: 42 MB
+        kind: AC car
+        text: "The rare fuel-injected Bonneville hardtop: 370 Tempest V8 on Rochester injection, 310 hp, Super Hydra-Matic, chrome, fins and a continental kit. With CSP the hood and trunk lid pop up, the odometer runs and every needle moves. Opening doors, wipers, refracting headlamps, damage and dirt. Eight skins."
+        es: { text: "El raro Bonneville hardtop con inyección: V8 Tempest 370 con inyección Rochester, 310 hp, Super Hydra-Matic, cromo, aletas y kit continental. Con CSP el capó y la tapa del baúl se levantan, el odómetro corre y todas las agujas se mueven. Puertas que abren, limpiaparabrisas, faros con refracción, daños y suciedad. Ocho pinturas." }
+        pt: { text: "O raro Bonneville hardtop com injeção: V8 Tempest 370 com injeção Rochester, 310 hp, Super Hydra-Matic, cromo, rabos de peixe e kit continental. Com CSP o capô e a tampa do porta-malas se levantam, o hodômetro roda e todos os ponteiros se movem. Portas que abrem, limpadores, faróis com refração, danos e sujeira. Oito pinturas." }
       - name: Cord 812 SC Phaeton 1937
         id: cord_812_phaeton_1937
         url: https://sourceforge.net/projects/streetcorsa-mods/files/cord-812-sc-phaeton-1937/cord_812_phaeton_1937_v1.0.zip/download
