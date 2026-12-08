@@ -42,10 +42,6 @@ disableKinds = ["taxonomy", "term"]
 # footer). An empty url hides it everywhere. icon: a name in layouts/partials/icon.html. A card's words, in every
 # language, English too: i18n/<lang>.toml, social_<the name, letters only, in lower case>.
 [[params.social]]
-  name = "Discord"
-  url = "https://discord.gg/uebqRhN6w"
-  icon = "discord"
-[[params.social]]
   name = "GitHub"
   url = "https://github.com/streetcorsamods/street-corsa/issues"
   icon = "github"
