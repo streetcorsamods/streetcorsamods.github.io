@@ -36,12 +36,12 @@ groups:
         pt: { text: "O Speed Six de Woolf Barnato com a baixa carroceria cupê da Gurney Nutting, o carro da lenda do Trem Azul. Seis cilindros de 6,6 litros, 180 bhp, buzina Klaxon. Mostradores redesenhados do painel real, Hercule, o piloto cavalheiro de 1930, tambores e chassi por baixo, portas que abrem, limpadores, faróis que funcionam, eixos que se movem, danos e sujeira. Seis pinturas. Requer CSP." }
       - name: Mercedes-Benz SS Erdmann & Rossi 1930
         id: mercedes_benz_ss_er_1930
-        url: https://sourceforge.net/projects/streetcorsa-mods/files/mercedes-benz-ss-erdman-rossi-1930/mercedes_benz_ss_er_1930_v1.0.zip/download
-        size: 50 MB
+        url: https://sourceforge.net/projects/streetcorsa-mods/files/mercedes-benz-ss-erdman-rossi-1930/mercedes_benz_ss_er_1930_v1.1.zip/download
+        size: 57 MB
         kind: AC car
-        text: "A one-off: the supercharged SS that left the works as a racer in 1930 and wears a one-off Erdmann & Rossi sport roadster body, Best of Show at Pebble Beach. 7.1 litre six, 225 PS with the blower in, and you hear it whine. Period dials, opening doors, wipers, moving axle, damage and dirt. Four skins."
-        es: { text: "Un ejemplar único: el SS con compresor que salió de fábrica como auto de carreras en 1930 y lleva una carrocería sport roadster única de Erdmann & Rossi, Best of Show en Pebble Beach. Seis cilindros de 7,1 litros, 225 PS con el compresor, y se oye su silbido. Relojes de época, puertas que abren, limpiaparabrisas, eje que se mueve, daños y suciedad. Cuatro pinturas." }
-        pt: { text: "Um exemplar único: o SS com compressor que saiu da fábrica como carro de corrida em 1930 e veste uma carroceria sport roadster única da Erdmann & Rossi, Best of Show em Pebble Beach. Seis cilindros de 7,1 litros, 225 PS com o compressor, e dá para ouvir o assobio. Mostradores de época, portas que abrem, limpadores, eixo que se move, danos e sujeira. Quatro pinturas." }
+        text: "A one-off: the supercharged SS that left the works as a racer in 1930 and wears a one-off Erdmann & Rossi sport roadster body, Best of Show at Pebble Beach. 7.1 litre six, 225 PS with the blower in, and you hear it whine. Period dials, a 1930s works driver, finned drums and brake rods underneath, opening doors, wipers, moving axles, damage and dirt. Four skins. Requires CSP."
+        es: { text: "Un ejemplar único: el SS con compresor que salió de fábrica como auto de carreras en 1930 y lleva una carrocería sport roadster única de Erdmann & Rossi, Best of Show en Pebble Beach. Seis cilindros de 7,1 litros, 225 PS con el compresor, y se oye su silbido. Relojes de época, un piloto de fábrica de los años 30, tambores con aletas y varillas de freno debajo, puertas que abren, limpiaparabrisas, ejes que se mueven, daños y suciedad. Cuatro pinturas. Requiere CSP." }
+        pt: { text: "Um exemplar único: o SS com compressor que saiu da fábrica como carro de corrida em 1930 e veste uma carroceria sport roadster única da Erdmann & Rossi, Best of Show em Pebble Beach. Seis cilindros de 7,1 litros, 225 PS com o compressor, e dá para ouvir o assobio. Mostradores de época, um piloto de fábrica dos anos 30, tambores aletados e varetas de freio por baixo, portas que abrem, limpadores, eixos que se movem, danos e sujeira. Quatro pinturas. Requer CSP." }
       - name: Cadillac V-16 Roadster 1930
         id: cadillac_v16_roadster_1930
         url: https://sourceforge.net/projects/streetcorsa-mods/files/cadillac-v16-roadster-1930/cadillac_v16_roadster_1930_v1.0.zip/download
