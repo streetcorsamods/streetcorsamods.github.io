@@ -3,7 +3,7 @@ title: "Buick Roadmaster 1957"
 mod: buick_roadmaster_1957
 weight: 40
 description: "The Roadmaster Riviera two-door hardtop with the 364 Nailhead, 300 hp, and the horizontal speedometer. Eleven factory two-tones."
-version: "1.5"
+version: "1.7"
 folder: content/cars/buick_roadmaster_1957
 source: buick-roadmaster-75-riviera-1957
 credits:
@@ -37,6 +37,19 @@ mirrors.
 
 Eleven skins: 1957 Buick two-tones, named as Buick named the colours, each with a factory 76A interior trim (green,
 blue, black and ivory, grey, or rust and ivory).
+
+## What's new in 1.7
+
+Requires Custom Shaders Patch.
+
+- Opening doors, with door cards, jambs, hinges, latches and strikers modelled after photos of real cars. The door windows wind down (Extra A) and the vent panes open (Extra B).
+- The cabin rebuilt after photos: seats in their factory brocade and leather with piping and chrome mouldings, seat bases, carpet and mats, pedals, door and quarter trims, kick panels and sill plates.
+- The dashboard: a narrower speedometer as on the real car, a new clock with a sweep second hand, the radio, the engine-turned fascia, the round light and heater controls, and a Dynaflow quadrant with a working gear pointer.
+- The steering wheel re-made to the real 17.5 in wheel; new tyres and wheel covers, the Buick script level on every wheel.
+- Roof, rear-window and deck-lid chrome mouldings, deck-lid handles and lock, sun visors, roof-rail lamps and the antenna; the underside modelled (frame, torque tube, axle, springs, shocks, dual exhaust, tank).
+- Clear headlamp lenses over the chrome reflectors, a lit radio dial, front turn signals, dash tell-tales, exhaust smoke, wiper trace and a CSP odometer.
+- Ambient occlusion baked into the paint and cabin textures, the Kunos way, plus a vertex AO bake; brighter, truer chrome inside and out.
+- About 615,000 triangles in the main model with the same look, a slim cabin copy at a distance and fewer draw calls: faster in big fields.
 
 ## What's new in 1.5
 
