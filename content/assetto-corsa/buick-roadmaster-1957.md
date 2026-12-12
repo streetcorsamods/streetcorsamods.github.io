@@ -11,6 +11,11 @@ credits:
   - "Port, physics, engine sound (engine-sim, Nailhead V8), gauges, interior trims, dashboard details and skins: Street Corsa Mods"
   - "Engine sound banks built on Kunos Simulazioni's Assetto Corsa audio SDK; driver pose, animations and collider box from Kunos Simulazioni's Alfa Romeo GTA"
 shots:
+  - { img: shot-front, caption: "In the hangar: the grille, the bumper bombs and the Ventiports" }
+  - { img: shot-rear, caption: "The sweepspear and the fins" }
+  - { img: shot-side, caption: "Side on: 127.5 in of wheelbase" }
+  - { img: shot-low, caption: "Low at the front" }
+  - { img: shot-deck, caption: "ROADMASTER across the deck lid" }
   - { img: starlight-blue-dover-white, caption: "Starlight Blue and Dover White" }
   - { img: carlsbad-black-dover-white, caption: "Carlsbad Black and Dover White" }
   - { img: garnet-red-dover-white, caption: "Garnet Red and Dover White" }
