@@ -28,12 +28,12 @@ groups:
         pt: { text: "O Cord \"coffin nose\" de Gordon Buehrig: tração dianteira, um V8 Lycoming com compressor e seu assobio, e faróis que saem dos para-lamas. Painel refeito a partir de fotos, painéis que abrem, mostradores e extras CSP, portas, limpadores, suspensão que se move, danos e sujeira. Doze pinturas." }
       - name: Bentley Speed Six "Blue Train" 1930
         id: bentley_speed_six_blue_train_1930
-        url: https://sourceforge.net/projects/streetcorsa-mods/files/bentley-speed-six-blue-train-1930/bentley_speed_six_blue_train_1930_v1.0.zip/download
-        size: 30 MB
+        url: https://sourceforge.net/projects/streetcorsa-mods/files/bentley-speed-six-blue-train-1930/bentley_speed_six_blue_train_1930_v1.1.zip/download
+        size: 62 MB
         kind: AC car
-        text: "Woolf Barnato's Speed Six with the low Gurney Nutting coupé body, the car of the Blue Train legend. 6.6 litre six, 180 bhp, a motor Klaxon. Dials redrawn from the real dash, opening doors, wipers, working lamps, moving axles, damage and dirt. Six skins."
-        es: { text: "El Speed Six de Woolf Barnato con la baja carrocería coupé de Gurney Nutting, el auto de la leyenda del Tren Azul. Seis cilindros de 6,6 litros, 180 bhp, bocina Klaxon. Relojes redibujados del tablero real, puertas que abren, limpiaparabrisas, luces que funcionan, ejes que se mueven, daños y suciedad. Seis pinturas." }
-        pt: { text: "O Speed Six de Woolf Barnato com a baixa carroceria cupê da Gurney Nutting, o carro da lenda do Trem Azul. Seis cilindros de 6,6 litros, 180 bhp, buzina Klaxon. Mostradores redesenhados do painel real, portas que abrem, limpadores, faróis que funcionam, eixos que se movem, danos e sujeira. Seis pinturas." }
+        text: "Woolf Barnato's Speed Six with the low Gurney Nutting coupé body, the car of the Blue Train legend. 6.6 litre six, 180 bhp, a motor Klaxon. Dials redrawn from the real dash, Hercule the 1930 gentleman driver, drums and chassis underneath, opening doors, wipers, working lamps, moving axles, damage and dirt. Six skins. Requires CSP."
+        es: { text: "El Speed Six de Woolf Barnato con la baja carrocería coupé de Gurney Nutting, el auto de la leyenda del Tren Azul. Seis cilindros de 6,6 litros, 180 bhp, bocina Klaxon. Relojes redibujados del tablero real, Hercule, el piloto caballero de 1930, tambores y chasis debajo, puertas que abren, limpiaparabrisas, luces que funcionan, ejes que se mueven, daños y suciedad. Seis pinturas. Requiere CSP." }
+        pt: { text: "O Speed Six de Woolf Barnato com a baixa carroceria cupê da Gurney Nutting, o carro da lenda do Trem Azul. Seis cilindros de 6,6 litros, 180 bhp, buzina Klaxon. Mostradores redesenhados do painel real, Hercule, o piloto cavalheiro de 1930, tambores e chassi por baixo, portas que abrem, limpadores, faróis que funcionam, eixos que se movem, danos e sujeira. Seis pinturas. Requer CSP." }
       - name: Mercedes-Benz SS Erdmann & Rossi 1930
         id: mercedes_benz_ss_er_1930
         url: https://sourceforge.net/projects/streetcorsa-mods/files/mercedes-benz-ss-erdman-rossi-1930/mercedes_benz_ss_er_1930_v1.0.zip/download
