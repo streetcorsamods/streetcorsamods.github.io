@@ -3,7 +3,7 @@ title: "Plymouth Satellite Sebring 1971"
 mod: plymouth_satellite_sebring_1971
 weight: 60
 description: "The two-door hardtop with the 383 four-barrel, 300 hp, TorqueFlite and the woodgrain Rallye cluster. Sixteen 1971 colours."
-version: "1.5"
+version: "1.6"
 folder: content/cars/plymouth_satellite_sebring_1971
 source: plymouth-satellite-sebring-1971
 credits:
@@ -11,6 +11,12 @@ credits:
   - "Port, physics, engine sound (engine-sim, 383 B big block), gauges, interior and skins: Street Corsa Mods"
   - "Engine sound banks built on Kunos Simulazioni's Assetto Corsa audio SDK; driver pose and animations from Kunos Simulazioni's Alfa Romeo GTA"
 shots:
+  - { img: shot-lemans, caption: "Head on at Le Mans 1923" }
+  - { img: shot-pair, caption: "Two Satellites at Le Mans 1923" }
+  - { img: shot-red, caption: "Low sun through the trees" }
+  - { img: shot-low, caption: "The loop bumper and the quad lamps" }
+  - { img: shot-front, caption: "The power-bulge hood and the split grille" }
+  - { img: shot-door, caption: "Door open: buckets and the woodgrain Rallye cluster" }
   - { img: true-blue-metallic, caption: "True Blue Metallic" }
   - { img: formal-black, caption: "Formal Black" }
   - { img: sno-white, caption: "Sno-White" }
@@ -38,6 +44,19 @@ in wheelbase, about 3560 lb. The physics are written from 1971 Satellite figures
 The model was published as a GTX, but it shows a Satellite Sebring, its own scripts and plate included, so that's the
 car it is here. Black vinyl roof and buckets, the woodgrain Rallye cluster with working speedometer, fuel and
 temperature needles. Sixteen skins: the 1971 Plymouth colours, named as Plymouth named them.
+
+## What's new in 1.6
+
+- Suspension rewritten to the real car: the rear leaf springs locate the axle (the made-up track bar is gone), the
+  rear takes its share of the roll, and the springs flex with the axle over kerbs.
+- Brakes strong enough to lock the wheels, and the aerodynamics fixed (the body made downforce; it now has the light
+  lift of the real car). The car info says 210 km/h, the top speed measured in game.
+- Underneath: brake drums and backing plates behind the wheels, and front spindles that steer with them.
+- Ambient occlusion baked into the paint: it darkens in the door jambs and under the bumpers and trim.
+- Engine sound cleaned up: no hiss under the engine note, no metallic ring from outside, a quieter transmission whine.
+- Working odometer, oil and alternator gauges, a dash light, exhaust smoke and a wiper trace in the rain on Custom
+  Shaders Patch, which it now requires (0.3.1 or newer).
+- The model is split and named by part, and the cabin seen from outside no longer shows broken gauge tunnels.
 
 ## What's new in 1.5
 
