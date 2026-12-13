@@ -20,7 +20,7 @@ Gurney Nutting made for Barnato. The honest version of the story is that its rec
 1930, after the run, and the bet itself was won in his Mulliner saloon. But it was the coupé that took the name, and
 it's the coupé everybody remembers: the Blue Train Bentley.
 
-![Dove grey: the long bonnet and the low fastback](/images/assetto-corsa/bentley-speed-six-blue-train-1930/shot-side.jpg "Side")
+![Dove grey: the long bonnet and the low fastback](/images/assetto-corsa/bentley-speed-six-blue-train-1930/shot-side-v10.jpg "Side")
 
 Under that bonnet is the Speed Six engine: 6.6 litres, one overhead camshaft, four valves a cylinder, two SU
 carburettors, 180 bhp at 3,500 rpm. A four-speed C-type gearbox with the lever on the right, beam axles on leaf

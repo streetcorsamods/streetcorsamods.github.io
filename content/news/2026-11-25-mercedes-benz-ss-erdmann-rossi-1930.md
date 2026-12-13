@@ -37,7 +37,7 @@ suspension, plus wipers, rim blur on the wire wheels, Kunos-style damage and dir
 assists), and a driver and crew dressed for each skin. Four skins: black with red leather, black with white leather
 like 36348 today, racing white with red leather, and the model's own pale silver with cream.
 
-![In the dark of the showroom](/images/assetto-corsa/mercedes-benz-ss-erdmann-rossi-1930/shot-night.jpg "At night")
+![In the dark of the showroom](/images/assetto-corsa/mercedes-benz-ss-erdmann-rossi-1930/shot-night-v10.jpg "At night")
 
 Download it from its page in [AC Mods](/assetto-corsa/mercedes-benz-ss-erdmann-rossi-1930/) and drop the zip onto
 Content Manager. Like all our cars, it's open to anybody who wants to make it better: its files are in an
