@@ -3,7 +3,7 @@ title: "Oldsmobile Cutlass Supreme Holiday Sedan 1971"
 mod: oldsmobile_cutlass_supreme_1971
 weight: 55
 description: "The four-door Cutlass Supreme hardtop with the Rocket 350 four-barrel: 260 hp, Turbo Hydra-matic, walnut-grain dash. Sixteen skins, each with its factory interior."
-version: "1.5"
+version: "1.6"
 folder: content/cars/oldsmobile_cutlass_supreme_1971
 source: oldsmobile-cutlass-supreme-holiday-sedan-1971
 skins: 16
@@ -12,6 +12,12 @@ credits:
   - "Port, physics, engine sound (engine-sim, Oldsmobile V8), interior, gauges and skins: Street Corsa Mods"
   - "Engine sound banks built on Kunos Simulazioni's Assetto Corsa audio SDK; driver pose and steering animation from Kunos Simulazioni's Maserati Levante, collider box from its Alfa Romeo GTA"
 shots:
+  - { img: shot-lemans, caption: "On the road at Le Mans 1923" }
+  - { img: shot-race, caption: "Matador Red leading Sable Brown" }
+  - { img: shot-front, caption: "The split grille and the quad lamps" }
+  - { img: shot-rear, caption: "The deck lid and the dual exhaust" }
+  - { img: shot-gold, caption: "Saturn Gold, head on" }
+  - { img: shot-plate, caption: "The Street Corsa plate, lit at night on CSP" }
   - { img: medium-blue-metallic, caption: "Medium Blue Metallic (as modelled)" }
   - { img: matador-red, caption: "75 Matador Red" }
   - { img: ebony-black, caption: "19 Ebony Black" }
@@ -45,6 +51,22 @@ only; the buckets and the console came on the coupe and the convertible.
 Sixteen skins: the model's own blue and the fifteen colours Oldsmobile offered on the 1971 intermediates, named and
 numbered as Oldsmobile did. Each comes with the interior trim the factory recommended for that colour (black, blue,
 sienna, jade green or sandalwood), with the seats, door panels, instrument panel, carpet and headliner keyed to it.
+
+## What's new in 1.6
+
+- The body is cut into its real panels along the model's own shut lines (hood, deck lid, doors, fenders), the hood's
+  faceted surface is smoothed, and the slot between the hood lip and the grille is closed.
+- A full underside: drum brakes, the front wishbones and steering linkage, the rear four-link with its coil springs
+  and shocks, the frame, the engine and Turbo Hydra-matic from below, dual exhaust and fuel tank, all moving with the
+  wheels.
+- Cabin: baked shading on the upholstery, dash pad and headliner; the dash ends and the windscreen pillars are closed
+  and the cowl vents have a plenum behind them (no more see-through corners).
+- Physics: the rear springs sit at their real spacing, the body no longer makes downforce, the brakes can lock the
+  drums at full pedal, and the car info says 209 km/h and 9.0 s to 100, what the car does.
+- On Custom Shaders Patch, which it now requires (0.3.1 or newer): running odometer, live clock and oil gauge,
+  refracting headlamps, smoke at both tail pipes, a wiper trace in the rain, a soft dash glow at night.
+- Far lamps stay lit at a distance, fewer draw calls for big fields, smoother engine loops and a quieter
+  transmission whine.
 
 ## What's new in 1.5
 
