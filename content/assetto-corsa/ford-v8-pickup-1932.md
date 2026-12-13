@@ -3,12 +3,13 @@ title: "Ford V8 Pickup 1932"
 mod: ford_v8_pickup_1932
 weight: 10
 description: "The 1932 closed-cab pickup with the 221 flathead V8: 65 hp, three-speed, transverse leaves, wire wheels and an ahooga horn."
-version: "1.7"
+version: "1.8"
 folder: content/cars/ford_v8_pickup_1932
 source: ford-v8-pickup-1932
 credits:
   - "3D model: \"Ford Model B Pickup (1932)\" by Voronin_37, CC BY 4.0: https://sketchfab.com/3d-models/ford-model-b-pickup-1932-e3ecbcbb25fa42e482d4f4bdf37ccaff"
-  - "Port, physics, engine sound (engine-sim, stock 1932 flathead), horn cycle, gauges, interior, tail lamps and clean skins: Street Corsa Mods"
+  - "Engine sound: the idle and its texture re-laid from a real Ford flathead V8 recording (YouTube compilation \"FORD FLATHEAD V8 Engines Cold Starting Up and NICE Sound\"); revs and limiter rendered with engine-sim from our stock 1932 flathead voice and shaped to it"
+  - "Port, physics, engine sound processing, horn cycle, gauges, interior, tail lamps and clean skins: Street Corsa Mods"
   - "Horn recording: \"Old Car Ahooga Horn\" by craigsmith, Freesound 480002, CC0: https://freesound.org/people/craigsmith/sounds/480002/"
   - "Engine sound banks built on Kunos Simulazioni's Assetto Corsa audio SDK; driver pose and animations from Kunos Simulazioni's Alfa Romeo GTA"
 shots:
@@ -27,8 +28,21 @@ Three-speed (2.82/1.60/1.00) on a 4.11 axle, transverse leaf springs front and r
 mechanical drums, 18 in wire wheels on 5.25-18 tyres, about 2476 lb. The physics are written from 1932 Ford figures.
 
 The cab is period: gloss black dash, engine-turned cluster with working needles, tan leather. Duolamp tail lamps, and an
-ahooga horn whose release tail is played by a small Custom Shaders Patch script (without CSP the horn just stops). The
-skins: the worn sign-written truck as it was modelled, and six clean 1932 Ford colours with black fenders.
+ahooga horn. The skins: the worn sign-written truck as it was modelled, and six clean 1932 Ford colours with black
+fenders. It requires Custom Shaders Patch 0.3.1 or newer.
+
+## What's new in 1.8
+
+- A new engine sound: the idle is a real Ford flathead V8, re-laid pulse by pulse from a recording; the revs are our own
+  flathead made rougher and shaped to that recording's tone, with a rev limiter to match.
+- Now requires Custom Shaders Patch (0.3.1 or newer): extended physics with a true rigid front axle (the beam tilts and
+  steers as one piece on its split wishbone), the rear axle located by the torque tube, and a little frame twist.
+- The tailgate drops on Extra A (stationary), hanging on its chains; the left half of the hood folds open on Extra B.
+- Working clock and ammeter, odometer and trip figures in the speedometer window.
+- Headlamps with depth in each lens, a lit plate, a soft dash glow at night, a puff of smoke from the tail pipe, and a
+  finer leather sheen on the seat and trim.
+- New brake drums and backing plates; the drums turn with the wheels, rear too.
+- Cleaner reflections on the hood, rear fenders and cab roof, and the body is cut into its real panels.
 
 ## What's new in 1.7
 
