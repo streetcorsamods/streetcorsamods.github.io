@@ -17,6 +17,7 @@ shots:
   - { img: shot-v11-side, caption: "Side on: whitewalls, stake racks, the bed at factory height" }
   - { img: shot-v11-above, caption: "From above: bed, stake racks and the CHEVROLET tailgate" }
   - { img: shot-v11-rear, caption: "Rear three-quarter" }
+  - { img: shot-v11-emblem, caption: "The traced CHEVROLET 3100 hood-side emblem" }
   - { img: shot-front, caption: "Swift Red, out in the open" }
   - { img: shot-emblem, caption: "The CHEVROLET 3100 hood emblem" }
   - { img: shot-door, caption: "Door open: bench, door panel, dash" }
