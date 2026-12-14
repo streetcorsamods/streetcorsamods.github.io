@@ -3,7 +3,7 @@ title: "Buick Riviera 1963"
 mod: buick_riviera_1963
 weight: 50
 description: "The first-year Riviera: 401 Nailhead, 325 hp, Twin Turbine, the brushed-aluminium dash and walnut console. Sixteen colours."
-version: "1.5"
+version: "1.7"
 folder: content/cars/buick_riviera_1963
 source: buick-riviera-1963
 credits:
@@ -11,6 +11,9 @@ credits:
   - "Port, physics, engine sound (engine-sim, 401 Nailhead), gauges, interior, headlamp lenses and skins: Street Corsa Mods"
   - "Engine sound banks built on Kunos Simulazioni's Assetto Corsa audio SDK; driver pose, animations and collider box from Kunos Simulazioni's Alfa Romeo GTA"
 shots:
+  - { img: shot-v17-granada-red, caption: "Granada Red" }
+  - { img: shot-v17-silver-cloud, caption: "Silver Cloud" }
+  - { img: shot-v17-marlin-blue, caption: "Marlin Blue" }
   - { img: marlin-blue, caption: "Marlin Blue" }
   - { img: regal-black, caption: "Regal Black" }
   - { img: arctic-white, caption: "Arctic White" }
@@ -39,6 +42,24 @@ drums, power steering, 7.10-15 whitewalls on 15 in wheels, 117 in wheelbase, 399
 The model came lowered on 18 in custom wheels: it sits at factory height here, on 15 in wheels and whitewalls. The black
 interior has the brushed-aluminium instrument panel and walnut console, working gauges and clock. Sixteen skins: the
 1963 Riviera colours, named as Buick named them.
+
+## What's new in 1.7
+
+- Cleaner reflections: the wheel-arch flares are rebuilt as smooth swept surfaces (no steps round each arch) and the
+  hood's raised panels behind the nose are re-shaped (no kink).
+- Window chrome finished: the windscreen moulding stays whole on the A-pillar when the door opens, the rear side
+  windows get a chrome front edge, and there are no stray bars or tips on the open door's vent frame or the quarter
+  window moulding. The dash top no longer shows outside the bottom of the windscreen.
+- The rear suspension is modelled: trailing arms, coil springs and shocks, moving with the axle.
+- Four-lamp headlights: the outer pair on low beam, all four on high, clear sealed-beam lenses over lit reflectors.
+  Amber front turn signals behind the fender-tip grilles, a dash glow at night, exhaust smoke, a wiper trace and a
+  running odometer.
+- Physics: brakes to about 1.2 g, no more downforce (the lift sign was inverted), real fuel use, bumper and bonnet
+  cameras placed from the centre of gravity. Smoother engine loops and a quieter gearbox whine.
+- From 1.6 (never published on its own): opening doors with finished door shuts, jambs, hinges and latches, working
+  wipers, a rear axle that moves with the wheels, Kunos-style damage and dirt, rim blur, six F6 cameras, driver suit
+  and pit crew matched to each skin.
+- It now requires Custom Shaders Patch (0.3.1 or newer).
 
 ## What's new in 1.5
 
