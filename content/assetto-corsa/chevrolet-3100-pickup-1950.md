@@ -13,9 +13,10 @@ credits:
   - "Port, physics, engine sound (engine-sim, Chevrolet 216 six), the 1950s farmer driver, wheels, gauges, cab interior, added parts and skins: Street Corsa Mods"
   - "Engine sound banks built on Kunos Simulazioni's Assetto Corsa audio SDK; driver pose, animations and collider box from Kunos Simulazioni's Alfa Romeo GTA"
 shots:
-  - { img: shot-v11-swift-red, caption: "Swift Red" }
-  - { img: shot-v11-forester-green, caption: "Forester Green" }
-  - { img: shot-v11-omaha-orange, caption: "Omaha Orange" }
+  - { img: shot-v11-front, caption: "Version 1.1 in the showroom" }
+  - { img: shot-v11-side, caption: "Side on: whitewalls, stake racks, the bed at factory height" }
+  - { img: shot-v11-above, caption: "From above: bed, stake racks and the CHEVROLET tailgate" }
+  - { img: shot-v11-rear, caption: "Rear three-quarter" }
   - { img: shot-front, caption: "Swift Red, out in the open" }
   - { img: shot-emblem, caption: "The CHEVROLET 3100 hood emblem" }
   - { img: shot-door, caption: "Door open: bench, door panel, dash" }
