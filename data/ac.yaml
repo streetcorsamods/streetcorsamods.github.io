@@ -116,12 +116,12 @@ groups:
         pt: { text: "O Impala de quatro portas com o V8 348 Turbo-Thrust, 250 hp, Powerglide, chassi em X e faixa branca. Quatro faróis, limpadores, eixo que se move, danos e sujeira. Vinte e quatro pinturas, as cores e saia-e-blusa de 1960, cada uma com o interior pied-de-poule." }
       - name: Buick Riviera 1963
         id: buick_riviera_1963
-        url: https://sourceforge.net/projects/streetcorsa-mods/files/buick-riviera-1963/buick_riviera_1963_v1.5.zip/download
-        size: 43 MB
+        url: https://sourceforge.net/projects/streetcorsa-mods/files/buick-riviera-1963/buick_riviera_1963_v1.7.zip/download
+        size: 48 MB
         kind: AC car
-        text: The first-year Riviera. 401 Nailhead, 325 hp, Twin Turbine, brushed-aluminium dash and walnut console. Sixteen skins.
-        es: { text: "El Riviera del primer año. Nailhead 401, 325 hp, Twin Turbine, tablero de aluminio cepillado y consola de nogal. Dieciséis pinturas." }
-        pt: { text: "O Riviera do primeiro ano. Nailhead 401, 325 hp, Twin Turbine, painel de alumínio escovado e console de nogueira. Dezesseis pinturas." }
+        text: "The first-year Riviera. 401 Nailhead, 325 hp, Twin Turbine, brushed-aluminium dash and walnut console. Opening doors, wipers, four-lamp headlights, damage and dirt. Sixteen skins. Requires CSP."
+        es: { text: "El Riviera del primer año. Nailhead 401, 325 hp, Twin Turbine, tablero de aluminio cepillado y consola de nogal. Puertas que abren, limpiaparabrisas, cuatro faros, daños y suciedad. Dieciséis pinturas. Requiere CSP." }
+        pt: { text: "O Riviera do primeiro ano. Nailhead 401, 325 hp, Twin Turbine, painel de alumínio escovado e console de nogueira. Portas que abrem, limpadores, quatro faróis, danos e sujeira. Dezesseis pinturas. Requer CSP." }
       - name: Oldsmobile Cutlass Supreme Holiday Sedan 1971
         id: oldsmobile_cutlass_supreme_1971
         url: https://sourceforge.net/projects/streetcorsa-mods/files/oldsmobile-cutlass-supreme-holiday-sedan-1971/oldsmobile_cutlass_supreme_1971_v1.6.zip/download
